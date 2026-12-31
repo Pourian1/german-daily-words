@@ -1,0 +1,966 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "words": [
+    {
+      "w": "die Erfahrung",
+      "f": "Pl. Erfahrungen",
+      "t": "die",
+      "e": "experience",
+      "ex": "Er hat viel Erfahrung als Krankenpfleger.",
+      "exE": "He has a lot of experience as a nurse."
+    },
+    {
+      "w": "der Termin",
+      "f": "Pl. Termine",
+      "t": "der",
+      "e": "appointment",
+      "ex": "Ich habe morgen um zehn einen Termin.",
+      "exE": "I have an appointment tomorrow at ten."
+    },
+    {
+      "w": "die Möglichkeit",
+      "f": "Pl. Möglichkeiten",
+      "t": "die",
+      "e": "possibility / option",
+      "ex": "Gibt es noch eine andere Möglichkeit?",
+      "exE": "Is there another option?"
+    },
+    {
+      "w": "das Ergebnis",
+      "f": "Pl. Ergebnisse",
+      "t": "das",
+      "e": "result",
+      "ex": "Das Ergebnis kommt heute Nachmittag.",
+      "exE": "The result arrives this afternoon."
+    },
+    {
+      "w": "erklären",
+      "f": "hat erklärt",
+      "t": "verb",
+      "e": "to explain",
+      "ex": "Können Sie das bitte kurz erklären?",
+      "exE": "Could you briefly explain that?"
+    },
+    {
+      "w": "wichtig",
+      "f": "wichtiger · am wichtigsten",
+      "t": "adj",
+      "e": "important",
+      "ex": "Schlaf ist sehr wichtig für die Gesundheit.",
+      "exE": "Sleep is very important for health."
+    },
+    {
+      "w": "der Unterschied",
+      "f": "Pl. Unterschiede",
+      "t": "der",
+      "e": "difference",
+      "ex": "Was ist der Unterschied zwischen beiden?",
+      "exE": "What is the difference between the two?"
+    },
+    {
+      "w": "die Lösung",
+      "f": "Pl. Lösungen",
+      "t": "die",
+      "e": "solution / answer",
+      "ex": "Wir finden sicher eine gute Lösung.",
+      "exE": "We will surely find a good solution."
+    },
+    {
+      "w": "das Gefühl",
+      "f": "Pl. Gefühle",
+      "t": "das",
+      "e": "feeling",
+      "ex": "Ich habe dabei ein gutes Gefühl.",
+      "exE": "I have a good feeling about it."
+    },
+    {
+      "w": "vergessen",
+      "f": "hat vergessen",
+      "t": "verb",
+      "e": "to forget",
+      "ex": "Ich habe mein Ladegerät vergessen.",
+      "exE": "I forgot my charger."
+    },
+    {
+      "w": "der Erfolg",
+      "f": "Pl. Erfolge",
+      "t": "der",
+      "e": "success",
+      "ex": "Viel Erfolg bei der Prüfung morgen!",
+      "exE": "Good luck with the exam tomorrow!"
+    },
+    {
+      "w": "die Entscheidung",
+      "f": "Pl. Entscheidungen",
+      "t": "die",
+      "e": "decision",
+      "ex": "Das war keine leichte Entscheidung.",
+      "exE": "That was not an easy decision."
+    },
+    {
+      "w": "das Beispiel",
+      "f": "Pl. Beispiele",
+      "t": "das",
+      "e": "example",
+      "ex": "Kannst du mir ein Beispiel geben?",
+      "exE": "Can you give me an example?"
+    },
+    {
+      "w": "erreichen",
+      "f": "hat erreicht",
+      "t": "verb",
+      "e": "to reach / achieve",
+      "ex": "Ich möchte mein Ziel schnell erreichen.",
+      "exE": "I want to reach my goal quickly."
+    },
+    {
+      "w": "sicher",
+      "f": "sicherer · am sichersten",
+      "t": "adj",
+      "e": "sure / safe",
+      "ex": "Bist du dir da wirklich sicher?",
+      "exE": "Are you really sure about that?"
+    },
+    {
+      "w": "der Alltag",
+      "f": "Sg.",
+      "t": "der",
+      "e": "everyday life",
+      "ex": "Im Alltag spreche ich gern Deutsch.",
+      "exE": "I like speaking German in everyday life."
+    },
+    {
+      "w": "die Gelegenheit",
+      "f": "Pl. Gelegenheiten",
+      "t": "die",
+      "e": "opportunity / chance",
+      "ex": "Das ist eine tolle Gelegenheit für dich.",
+      "exE": "That is a great opportunity for you."
+    },
+    {
+      "w": "das Krankenhaus",
+      "f": "Pl. Krankenhäuser",
+      "t": "das",
+      "e": "hospital",
+      "ex": "Ich arbeite oft nachts im Krankenhaus.",
+      "exE": "I often work nights at the hospital."
+    },
+    {
+      "w": "versuchen",
+      "f": "hat versucht",
+      "t": "verb",
+      "e": "to try",
+      "ex": "Ich versuche, jeden Tag zu lernen.",
+      "exE": "I try to study every day."
+    },
+    {
+      "w": "selten",
+      "f": "seltener · am seltensten",
+      "t": "adj",
+      "e": "rarely / rare",
+      "ex": "Ich esse nur selten spät abends.",
+      "exE": "I only rarely eat late at night."
+    },
+    {
+      "w": "der Vorschlag",
+      "f": "Pl. Vorschläge",
+      "t": "der",
+      "e": "suggestion / proposal",
+      "ex": "Das ist ein wirklich guter Vorschlag.",
+      "exE": "That is a really good suggestion."
+    },
+    {
+      "w": "die Pause",
+      "f": "Pl. Pausen",
+      "t": "die",
+      "e": "break / pause",
+      "ex": "Nach dem Unterricht machen wir eine Pause.",
+      "exE": "After class we take a break."
+    },
+    {
+      "w": "das Wetter",
+      "f": "Sg.",
+      "t": "das",
+      "e": "weather",
+      "ex": "Das Wetter ist heute viel besser.",
+      "exE": "The weather is much better today."
+    },
+    {
+      "w": "verstehen",
+      "f": "hat verstanden",
+      "t": "verb",
+      "e": "to understand",
+      "ex": "Entschuldigung, ich verstehe nicht alles.",
+      "exE": "Sorry, I don't understand everything."
+    },
+    {
+      "w": "bereit",
+      "f": "adj",
+      "t": "adj",
+      "e": "ready",
+      "ex": "Bist du bereit für die nächste Frage?",
+      "exE": "Are you ready for the next question?"
+    },
+    {
+      "w": "der Gedanke",
+      "f": "Pl. Gedanken",
+      "t": "der",
+      "e": "thought / idea",
+      "ex": "Der Gedanke gefällt mir gut.",
+      "exE": "I like that thought."
+    },
+    {
+      "w": "die Schicht",
+      "f": "Pl. Schichten",
+      "t": "die",
+      "e": "shift (at work)",
+      "ex": "Meine Schicht beginnt um sieben Uhr.",
+      "exE": "My shift starts at seven o'clock."
+    },
+    {
+      "w": "das Vertrauen",
+      "f": "Sg.",
+      "t": "das",
+      "e": "trust",
+      "ex": "Vertrauen braucht immer etwas Zeit.",
+      "exE": "Trust always takes some time."
+    },
+    {
+      "w": "empfehlen",
+      "f": "hat empfohlen",
+      "t": "verb",
+      "e": "to recommend",
+      "ex": "Was können Sie hier empfehlen?",
+      "exE": "What can you recommend here?"
+    },
+    {
+      "w": "häufig",
+      "f": "häufiger · am häufigsten",
+      "t": "adj",
+      "e": "frequent / often",
+      "ex": "Dieser Fehler passiert ziemlich häufig.",
+      "exE": "This mistake happens fairly often."
+    },
+    {
+      "w": "der Grund",
+      "f": "Pl. Gründe",
+      "t": "der",
+      "e": "reason",
+      "ex": "Aus diesem Grund bleibe ich heute hier.",
+      "exE": "For this reason I am staying here today."
+    },
+    {
+      "w": "die Ruhe",
+      "f": "Sg.",
+      "t": "die",
+      "e": "calm / peace / quiet",
+      "ex": "Nach der Arbeit brauche ich etwas Ruhe.",
+      "exE": "After work I need some quiet."
+    },
+    {
+      "w": "das Ziel",
+      "f": "Pl. Ziele",
+      "t": "das",
+      "e": "goal / destination",
+      "ex": "Mein Ziel ist das B2-Zertifikat.",
+      "exE": "My goal is the B2 certificate."
+    },
+    {
+      "w": "entscheiden",
+      "f": "hat entschieden",
+      "t": "verb",
+      "e": "to decide",
+      "ex": "Das musst du selbst entscheiden.",
+      "exE": "You have to decide that yourself."
+    },
+    {
+      "w": "genug",
+      "f": "adv",
+      "t": "adj",
+      "e": "enough",
+      "ex": "Wir haben noch genug Zeit.",
+      "exE": "We still have enough time."
+    },
+    {
+      "w": "der Fehler",
+      "f": "Pl. Fehler",
+      "t": "der",
+      "e": "mistake / error",
+      "ex": "Aus Fehlern lernt man am meisten.",
+      "exE": "You learn the most from mistakes."
+    },
+    {
+      "w": "die Gesundheit",
+      "f": "Sg.",
+      "t": "die",
+      "e": "health",
+      "ex": "Gesundheit ist das Wichtigste im Leben.",
+      "exE": "Health is the most important thing in life."
+    },
+    {
+      "w": "das Gespräch",
+      "f": "Pl. Gespräche",
+      "t": "das",
+      "e": "conversation / talk",
+      "ex": "Vielen Dank für das nette Gespräch.",
+      "exE": "Thanks for the nice conversation."
+    },
+    {
+      "w": "vergleichen",
+      "f": "hat verglichen",
+      "t": "verb",
+      "e": "to compare",
+      "ex": "Lass uns die Preise kurz vergleichen.",
+      "exE": "Let's quickly compare the prices."
+    },
+    {
+      "w": "plötzlich",
+      "f": "adv / adj",
+      "t": "adj",
+      "e": "suddenly / sudden",
+      "ex": "Plötzlich ging das Licht im Flur aus.",
+      "exE": "Suddenly the hallway light went out."
+    },
+    {
+      "w": "der Schritt",
+      "f": "Pl. Schritte",
+      "t": "der",
+      "e": "step",
+      "ex": "Wir machen alles Schritt für Schritt.",
+      "exE": "We do everything step by step."
+    },
+    {
+      "w": "die Gewohnheit",
+      "f": "Pl. Gewohnheiten",
+      "t": "die",
+      "e": "habit",
+      "ex": "Gute Gewohnheiten machen vieles leichter.",
+      "exE": "Good habits make many things easier."
+    },
+    {
+      "w": "das Wissen",
+      "f": "Sg.",
+      "t": "das",
+      "e": "knowledge",
+      "ex": "Sein Wissen ist wirklich beeindruckend.",
+      "exE": "His knowledge is really impressive."
+    },
+    {
+      "w": "vorbereiten",
+      "f": "hat vorbereitet",
+      "t": "verb",
+      "e": "to prepare",
+      "ex": "Ich muss mich auf morgen vorbereiten.",
+      "exE": "I need to prepare for tomorrow."
+    },
+    {
+      "w": "zufrieden",
+      "f": "zufriedener · am zufriedensten",
+      "t": "adj",
+      "e": "satisfied / content",
+      "ex": "Ich bin mit dem Ergebnis sehr zufrieden.",
+      "exE": "I am very satisfied with the result."
+    },
+    {
+      "w": "der Vorteil",
+      "f": "Pl. Vorteile",
+      "t": "der",
+      "e": "advantage",
+      "ex": "Das hat einen großen Vorteil.",
+      "exE": "That has a big advantage."
+    },
+    {
+      "w": "die Verspätung",
+      "f": "Pl. Verspätungen",
+      "t": "die",
+      "e": "delay / lateness",
+      "ex": "Der Zug hat zehn Minuten Verspätung.",
+      "exE": "The train is ten minutes late."
+    },
+    {
+      "w": "das Medikament",
+      "f": "Pl. Medikamente",
+      "t": "das",
+      "e": "medication / medicine",
+      "ex": "Nehmen Sie dieses Medikament morgens.",
+      "exE": "Take this medication in the morning."
+    },
+    {
+      "w": "untersuchen",
+      "f": "hat untersucht",
+      "t": "verb",
+      "e": "to examine / check",
+      "ex": "Der Arzt untersucht den Patienten jetzt.",
+      "exE": "The doctor is examining the patient now."
+    },
+    {
+      "w": "ehrlich",
+      "f": "ehrlicher · am ehrlichsten",
+      "t": "adj",
+      "e": "honest / honestly",
+      "ex": "Ehrlich gesagt weiß ich es noch nicht.",
+      "exE": "Honestly, I don't know yet."
+    },
+    {
+      "w": "der Patient",
+      "f": "Pl. Patienten",
+      "t": "der",
+      "e": "patient",
+      "ex": "Der Patient schläft jetzt ruhig.",
+      "exE": "The patient is sleeping calmly now."
+    },
+    {
+      "w": "die Untersuchung",
+      "f": "Pl. Untersuchungen",
+      "t": "die",
+      "e": "examination / test",
+      "ex": "Die Untersuchung dauert etwa zwanzig Minuten.",
+      "exE": "The examination takes about twenty minutes."
+    },
+    {
+      "w": "das Fieber",
+      "f": "Sg.",
+      "t": "das",
+      "e": "fever",
+      "ex": "Sie hat seit gestern hohes Fieber.",
+      "exE": "She has had a high fever since yesterday."
+    },
+    {
+      "w": "aufpassen",
+      "f": "hat aufgepasst",
+      "t": "verb",
+      "e": "to pay attention / watch out",
+      "ex": "Pass gut auf die Aussprache auf!",
+      "exE": "Pay close attention to the pronunciation!"
+    },
+    {
+      "w": "müde",
+      "f": "müder · am müdesten",
+      "t": "adj",
+      "e": "tired",
+      "ex": "Nach der Nachtschicht bin ich sehr müde.",
+      "exE": "After the night shift I am very tired."
+    },
+    {
+      "w": "der Schmerz",
+      "f": "Pl. Schmerzen",
+      "t": "der",
+      "e": "pain",
+      "ex": "Haben Sie hier starke Schmerzen?",
+      "exE": "Do you have severe pain here?"
+    },
+    {
+      "w": "die Wirkung",
+      "f": "Pl. Wirkungen",
+      "t": "die",
+      "e": "effect",
+      "ex": "Die Wirkung beginnt nach einer Stunde.",
+      "exE": "The effect starts after an hour."
+    },
+    {
+      "w": "das Herz",
+      "f": "Pl. Herzen",
+      "t": "das",
+      "e": "heart",
+      "ex": "Sein Herz schlägt heute ganz regelmäßig.",
+      "exE": "His heart is beating very regularly today."
+    },
+    {
+      "w": "bemerken",
+      "f": "hat bemerkt",
+      "t": "verb",
+      "e": "to notice",
+      "ex": "Ich habe den Tippfehler sofort bemerkt.",
+      "exE": "I noticed the typo right away."
+    },
+    {
+      "w": "ruhig",
+      "f": "ruhiger · am ruhigsten",
+      "t": "adj",
+      "e": "calm / quiet",
+      "ex": "Bleib ganz ruhig, alles ist gut.",
+      "exE": "Stay calm, everything is fine."
+    },
+    {
+      "w": "der Plan",
+      "f": "Pl. Pläne",
+      "t": "der",
+      "e": "plan / schedule",
+      "ex": "Wie ist dein Plan für das Wochenende?",
+      "exE": "What is your plan for the weekend?"
+    },
+    {
+      "w": "die Aufgabe",
+      "f": "Pl. Aufgaben",
+      "t": "die",
+      "e": "task / exercise",
+      "ex": "Diese Aufgabe war gar nicht schwer.",
+      "exE": "This exercise was not hard at all."
+    },
+    {
+      "w": "das Problem",
+      "f": "Pl. Probleme",
+      "t": "das",
+      "e": "problem",
+      "ex": "Kein Problem, ich helfe dir gern.",
+      "exE": "No problem, I'm glad to help you."
+    },
+    {
+      "w": "wiederholen",
+      "f": "hat wiederholt",
+      "t": "verb",
+      "e": "to repeat",
+      "ex": "Könnten Sie den Satz bitte wiederholen?",
+      "exE": "Could you please repeat the sentence?"
+    },
+    {
+      "w": "deutlich",
+      "f": "deutlicher · am deutlichsten",
+      "t": "adj",
+      "e": "clear / clearly",
+      "ex": "Bitte sprechen Sie etwas deutlicher.",
+      "exE": "Please speak a bit more clearly."
+    },
+    {
+      "w": "der Anfang",
+      "f": "Pl. Anfänge",
+      "t": "der",
+      "e": "beginning / start",
+      "ex": "Aller Anfang ist schwer.",
+      "exE": "Every beginning is hard."
+    },
+    {
+      "w": "die Nachricht",
+      "f": "Pl. Nachrichten",
+      "t": "die",
+      "e": "message / news",
+      "ex": "Danke für deine schnelle Nachricht!",
+      "exE": "Thanks for your quick message!"
+    },
+    {
+      "w": "das Konto",
+      "f": "Pl. Konten",
+      "t": "das",
+      "e": "account",
+      "ex": "Ich brauche ein neues Konto in Deutschland.",
+      "exE": "I need a new account in Germany."
+    },
+    {
+      "w": "bezahlen",
+      "f": "hat bezahlt",
+      "t": "verb",
+      "e": "to pay",
+      "ex": "Kann ich hier mit Karte bezahlen?",
+      "exE": "Can I pay by card here?"
+    },
+    {
+      "w": "praktisch",
+      "f": "praktischer · am praktischsten",
+      "t": "adj",
+      "e": "practical / handy",
+      "ex": "Diese App ist im Alltag sehr praktisch.",
+      "exE": "This app is very handy in daily life."
+    },
+    {
+      "w": "der Preis",
+      "f": "Pl. Preise",
+      "t": "der",
+      "e": "price",
+      "ex": "Der Preis ist wirklich fair.",
+      "exE": "The price is really fair."
+    },
+    {
+      "w": "die Rechnung",
+      "f": "Pl. Rechnungen",
+      "t": "die",
+      "e": "bill / invoice",
+      "ex": "Die Rechnung, bitte!",
+      "exE": "The bill, please!"
+    },
+    {
+      "w": "das Angebot",
+      "f": "Pl. Angebote",
+      "t": "das",
+      "e": "offer / deal",
+      "ex": "Das ist ein sehr gutes Angebot.",
+      "exE": "That is a very good offer."
+    },
+    {
+      "w": "auswählen",
+      "f": "hat ausgewählt",
+      "t": "verb",
+      "e": "to choose / select",
+      "ex": "Wähle einfach die beste Option aus.",
+      "exE": "Just select the best option."
+    },
+    {
+      "w": "teuer",
+      "f": "teurer · am teuersten",
+      "t": "adj",
+      "e": "expensive",
+      "ex": "Die Miete dort ist ziemlich teuer.",
+      "exE": "The rent there is quite expensive."
+    },
+    {
+      "w": "der Vertrag",
+      "f": "Pl. Verträge",
+      "t": "der",
+      "e": "contract",
+      "ex": "Lies den Vertrag immer genau durch.",
+      "exE": "Always read the contract carefully."
+    },
+    {
+      "w": "die Wohnung",
+      "f": "Pl. Wohnungen",
+      "t": "die",
+      "e": "apartment / flat",
+      "ex": "Die Wohnung ist hell und ruhig.",
+      "exE": "The apartment is bright and quiet."
+    },
+    {
+      "w": "das Zimmer",
+      "f": "Pl. Zimmer",
+      "t": "das",
+      "e": "room",
+      "ex": "Mein Zimmer hat einen kleinen Balkon.",
+      "exE": "My room has a small balcony."
+    },
+    {
+      "w": "umziehen",
+      "f": "ist umgezogen",
+      "t": "verb",
+      "e": "to move (house)",
+      "ex": "Nächstes Jahr möchte ich nach Deutschland umziehen.",
+      "exE": "Next year I want to move to Germany."
+    },
+    {
+      "w": "bequem",
+      "f": "bequemer · am bequemsten",
+      "t": "adj",
+      "e": "comfortable",
+      "ex": "Diese Schuhe sind beim Stehen sehr bequem.",
+      "exE": "These shoes are very comfortable while standing."
+    },
+    {
+      "w": "der Weg",
+      "f": "Pl. Wege",
+      "t": "der",
+      "e": "way / path",
+      "ex": "Der Weg zum Bahnhof dauert zehn Minuten.",
+      "exE": "The way to the station takes ten minutes."
+    },
+    {
+      "w": "die Richtung",
+      "f": "Pl. Richtungen",
+      "t": "die",
+      "e": "direction",
+      "ex": "Sie gehen in die richtige Richtung.",
+      "exE": "You are going in the right direction."
+    },
+    {
+      "w": "das Fahrrad",
+      "f": "Pl. Fahrräder",
+      "t": "das",
+      "e": "bicycle",
+      "ex": "Ich fahre bei Sonne gern mit dem Fahrrad.",
+      "exE": "I like riding a bike when it's sunny."
+    },
+    {
+      "w": "ankommen",
+      "f": "ist angekommen",
+      "t": "verb",
+      "e": "to arrive",
+      "ex": "Wann kommst du morgen in Berlin an?",
+      "exE": "When do you arrive in Berlin tomorrow?"
+    },
+    {
+      "w": "pünktlich",
+      "f": "pünktlicher · am pünktlichsten",
+      "t": "adj",
+      "e": "punctual / on time",
+      "ex": "Der Bus war heute endlich pünktlich.",
+      "exE": "The bus was finally on time today."
+    },
+    {
+      "w": "der Urlaub",
+      "f": "Pl. Urlaube",
+      "t": "der",
+      "e": "vacation / holiday",
+      "ex": "Im Sommer brauche ich dringend Urlaub.",
+      "exE": "In summer I urgently need a vacation."
+    },
+    {
+      "w": "die Erinnerung",
+      "f": "Pl. Erinnerungen",
+      "t": "die",
+      "e": "memory / reminder",
+      "ex": "Ich habe eine schöne Erinnerung daran.",
+      "exE": "I have a nice memory of that."
+    },
+    {
+      "w": "das Lied",
+      "f": "Pl. Lieder",
+      "t": "das",
+      "e": "song",
+      "ex": "Dieses neue Lied klingt echt stark.",
+      "exE": "This new song sounds really strong."
+    },
+    {
+      "w": "üben",
+      "f": "hat geübt",
+      "t": "verb",
+      "e": "to practice",
+      "ex": "Wir üben jeden Abend eine halbe Stunde.",
+      "exE": "We practice half an hour every evening."
+    },
+    {
+      "w": "neugierig",
+      "f": "neugieriger · am neugierigsten",
+      "t": "adj",
+      "e": "curious",
+      "ex": "Ich bin neugierig auf deine Meinung.",
+      "exE": "I am curious about your opinion."
+    },
+    {
+      "w": "der Traum",
+      "f": "Pl. Träume",
+      "t": "der",
+      "e": "dream",
+      "ex": "Manchmal werden große Träume wahr.",
+      "exE": "Sometimes big dreams come true."
+    },
+    {
+      "w": "die Stimme",
+      "f": "Pl. Stimmen",
+      "t": "die",
+      "e": "voice",
+      "ex": "Deine Stimme klingt heute viel entspannter.",
+      "exE": "Your voice sounds much more relaxed today."
+    },
+    {
+      "w": "das Wochenende",
+      "f": "Pl. Wochenenden",
+      "t": "das",
+      "e": "weekend",
+      "ex": "Ich wünsche dir ein schönes Wochenende!",
+      "exE": "I wish you a nice weekend!"
+    },
+    {
+      "w": "beginnen",
+      "f": "hat begonnen",
+      "t": "verb",
+      "e": "to begin / start",
+      "ex": "Der Kurs beginnt genau um neun Uhr.",
+      "exE": "The course starts at nine o'clock sharp."
+    },
+    {
+      "w": "geduldig",
+      "f": "geduldiger · am geduldigsten",
+      "t": "adj",
+      "e": "patient (adj.)",
+      "ex": "Man muss beim Lernen geduldig bleiben.",
+      "exE": "You have to stay patient while learning."
+    },
+    {
+      "w": "der Beruf",
+      "f": "Pl. Berufe",
+      "t": "der",
+      "e": "profession / job",
+      "ex": "Mein Beruf ist nicht immer leicht.",
+      "exE": "My job is not always easy."
+    },
+    {
+      "w": "die Sprache",
+      "f": "Pl. Sprachen",
+      "t": "die",
+      "e": "language",
+      "ex": "Deutsch ist eine sehr logische Sprache.",
+      "exE": "German is a very logical language."
+    },
+    {
+      "w": "das Wörterbuch",
+      "f": "Pl. Wörterbücher",
+      "t": "das",
+      "e": "dictionary",
+      "ex": "Ich schaue das Wort im Wörterbuch nach.",
+      "exE": "I'll look the word up in the dictionary."
+    },
+    {
+      "w": "verbessern",
+      "f": "hat verbessert",
+      "t": "verb",
+      "e": "to improve",
+      "ex": "So kannst du dein Deutsch schnell verbessern.",
+      "exE": "This way you can improve your German fast."
+    },
+    {
+      "w": "möglich",
+      "f": "adv / adj",
+      "t": "adj",
+      "e": "possible",
+      "ex": "Ist das bis Freitag möglich?",
+      "exE": "Is that possible by Friday?"
+    },
+    {
+      "w": "der Platz",
+      "f": "Pl. Plätze",
+      "t": "der",
+      "e": "place / seat",
+      "ex": "Ist dieser Platz hier noch frei?",
+      "exE": "Is this seat still free?"
+    },
+    {
+      "w": "die Idee",
+      "f": "Pl. Ideen",
+      "t": "die",
+      "e": "idea",
+      "ex": "Das ist eine richtig gute Idee!",
+      "exE": "That is a really good idea!"
+    },
+    {
+      "w": "das Glück",
+      "f": "Sg.",
+      "t": "das",
+      "e": "luck / happiness",
+      "ex": "Zum Glück war es nur ein kurzer Stau.",
+      "exE": "Luckily it was only a short traffic jam."
+    },
+    {
+      "w": "passieren",
+      "f": "ist passiert",
+      "t": "verb",
+      "e": "to happen",
+      "ex": "Was ist denn gestern Abend passiert?",
+      "exE": "What happened last night?"
+    },
+    {
+      "w": "einfach",
+      "f": "einfacher · am einfachsten",
+      "t": "adj",
+      "e": "simple / easy",
+      "ex": "Mach es dir nicht zu kompliziert — ganz einfach!",
+      "exE": "Don't overcomplicate it — keep it simple!"
+    },
+    {
+      "w": "der Stress",
+      "f": "Sg.",
+      "t": "der",
+      "e": "stress",
+      "ex": "Mach dir keinen Stress wegen heute.",
+      "exE": "Don't stress yourself about today."
+    },
+    {
+      "w": "die Meinung",
+      "f": "Pl. Meinungen",
+      "t": "die",
+      "e": "opinion",
+      "ex": "Meiner Meinung nach passt das perfekt.",
+      "exE": "In my opinion that fits perfectly."
+    },
+    {
+      "w": "die Antwort",
+      "f": "Pl. Antworten",
+      "t": "die",
+      "e": "answer / reply",
+      "ex": "Vielen Dank für deine schnelle Antwort.",
+      "exE": "Thank you for your quick reply."
+    },
+    {
+      "w": "glauben",
+      "f": "hat geglaubt",
+      "t": "verb",
+      "e": "to believe / think",
+      "ex": "Ich glaube, das stimmt so.",
+      "exE": "I think that's right."
+    },
+    {
+      "w": "gespannt",
+      "f": "adj",
+      "t": "adj",
+      "e": "excited / curious",
+      "ex": "Ich bin schon sehr gespannt darauf.",
+      "exE": "I am really excited about it."
+    },
+    {
+      "w": "der Mut",
+      "f": "Sg.",
+      "t": "der",
+      "e": "courage",
+      "ex": "Dazu braucht man ein bisschen Mut.",
+      "exE": "That takes a little bit of courage."
+    },
+    {
+      "w": "die Hoffnung",
+      "f": "Pl. Hoffnungen",
+      "t": "die",
+      "e": "hope",
+      "ex": "Gib die Hoffnung nicht auf.",
+      "exE": "Don't give up hope."
+    },
+    {
+      "w": "das Licht",
+      "f": "Pl. Lichter",
+      "t": "das",
+      "e": "light",
+      "ex": "Das Licht hier ist angenehm warm.",
+      "exE": "The light here is pleasantly warm."
+    },
+    {
+      "w": "schaffen",
+      "f": "hat geschafft",
+      "t": "verb",
+      "e": "to manage / achieve",
+      "ex": "Du schaffst das ganz sicher!",
+      "exE": "You will definitely manage it!"
+    },
+    {
+      "w": "dankbar",
+      "f": "dankbarer · am dankbarsten",
+      "t": "adj",
+      "e": "grateful / thankful",
+      "ex": "Ich bin sehr dankbar für deine Hilfe.",
+      "exE": "I am very grateful for your help."
+    },
+    {
+      "w": "der Regen",
+      "f": "Sg.",
+      "t": "der",
+      "e": "rain",
+      "ex": "Ich mag den Klang von Regen.",
+      "exE": "I like the sound of rain."
+    },
+    {
+      "w": "die Nacht",
+      "f": "Pl. Nächte",
+      "t": "die",
+      "e": "night",
+      "ex": "Die Nacht war heute ziemlich lang.",
+      "exE": "Tonight was pretty long."
+    },
+    {
+      "w": "das Ende",
+      "f": "Pl. Enden",
+      "t": "das",
+      "e": "end",
+      "ex": "Am Ende hat alles gut geklappt.",
+      "exE": "In the end everything worked out well."
+    },
+    {
+      "w": "ausruhen",
+      "f": "hat ausgeruht (sich)",
+      "t": "verb",
+      "e": "to rest",
+      "ex": "Du solltest dich heute etwas ausruhen.",
+      "exE": "You should rest a bit today."
+    },
+    {
+      "w": "nützlich",
+      "f": "nützlicher · am nützlichsten",
+      "t": "adj",
+      "e": "useful / helpful",
+      "ex": "Diese Liste ist beim Lernen sehr nützlich.",
+      "exE": "This list is very useful when studying."
+    }
+  ]
+}
