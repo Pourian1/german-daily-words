@@ -70,12 +70,14 @@ async function loadWords() {
 
 const words = await loadWords();
 
-// Daily index based on local calendar date (changes cleanly at midnight)
+// 2 words per day: slot 1 (00:00–13:59) and slot 2 (14:00–23:59)
 const now = new Date();
 const localDayNumber = Math.floor(
   Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000
 );
-const entry = words[((localDayNumber % words.length) + words.length) % words.length];
+const isSecondSlot = now.getHours() >= 14;
+const slotIndex = (localDayNumber * 2) + (isSecondSlot ? 1 : 0);
+const entry = words[((slotIndex % words.length) + words.length) % words.length];
 
 // Color palette by word type (auto Light / Dark mode)
 const TYPE_META = {
@@ -115,7 +117,8 @@ function buildWidget() {
 
   const df = new DateFormatter();
   df.dateFormat = "d MMM";
-  const infoText = topRow.addText(`${df.string(now).toUpperCase()} · ${words.length}w`);
+  const slotTag = isSecondSlot ? "2/2" : "1/2";
+  const infoText = topRow.addText(`${df.string(now).toUpperCase()} · ${slotTag} · ${words.length}w`);
   infoText.font = Font.mediumSystemFont(9);
   infoText.textColor = mutedText;
 
@@ -167,9 +170,11 @@ function buildWidget() {
 
   w.addSpacer();
 
-  // Refresh after midnight local time
-  const nextMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 1, 0);
-  w.refreshAfterDate = nextMidnight;
+  // Refresh at next slot boundary: 14:01 today or 00:01 tomorrow
+  const nextRefresh = isSecondSlot
+    ? new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 1, 0)
+    : new Date(now.getFullYear(), now.getMonth(), now.getDate(), 14, 1, 0);
+  w.refreshAfterDate = nextRefresh;
 
   return w;
 }
